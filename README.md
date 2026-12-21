@@ -220,9 +220,14 @@ harmony_app_monitor/
 - ✅ 通知系统
 - ✅ 指令管理
 
-## 📄 许可证
+## 许可证
 
-本项目采用 [MITNC-1.0](LICENSE)（MIT + NO CLAUDE License，SPDX: `LicenseRef-MITNC-1.0`）协议。该协议属于 source-available（非 OSI 开源）协议，排除 Anthropic, PBC 及其关联方、爬虫和训练/评测管线的授权；根据第 2(c) 条，普通开发者与用户仍可正常使用自己选择的工具独立使用本软件。
+本项目采用 [MITNC-1.0](LICENSE)（SPDX: `LicenseRef-MITNC-1.0`）协议，属于非 OSI 认证的 source-available 协议。
+
+- 在保留宽松使用、修改与分发权限的同时，明确排除 Anthropic PBC 及其关联方、爬虫以及训练/评测管线对本项目代码的授权。
+- 根据协议第 2(c) 条，普通开发者和最终用户仍可正常使用自己选择的工具（包括 Claude 等）运行或开发本项目。
+
+完整条款见仓库根目录的 [LICENSE](LICENSE) 文件。
 
 ## 🤝 贡献指南
 
